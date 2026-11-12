@@ -29,3 +29,7 @@ L'app tourne sur `http://localhost:3000`.
 - [ ] Persistance SQLite sur disque
 - [ ] Auth basique
 - [ ] Export Markdown
+
+## Licence
+
+MIT
