@@ -1,6 +1,6 @@
 {
   "name": "hacknotes-ai",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "AI-assisted pentest notes",
   "main": "server.js",
   "author": "Grincheux77",
